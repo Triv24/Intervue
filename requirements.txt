@@ -5,3 +5,4 @@ langchain_core
 langchain_community
 langgraph
 uvicorn
+dotenv
